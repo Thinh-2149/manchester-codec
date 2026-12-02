@@ -1,0 +1,11 @@
+{
+  "slug": "manchester-codec",
+  "title": "Manchester Data Encoder and Decoder",
+  "columns": [
+    "Half pair",
+    "Valid",
+    "Error",
+    "Last good bit"
+  ],
+  "sampleCount": 4
+}
